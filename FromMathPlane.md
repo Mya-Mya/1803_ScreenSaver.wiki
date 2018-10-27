@@ -15,9 +15,10 @@
 
 ## 例題 
 y=x^2をDxLib画面(1000,1000)内に大きく表示
-'FromMathPlane inst(1000,500,1000)' 第1象限と第2象限が等しく見えるように調整
-for(DxX=0 ;DxX<1000 ;DxX++) DxLib画面内、つまりx座標0から1000まで描画したい
-MathX = inst.fromX (DxX) DxLib平面のx座標を数学平面のx座標に変換
-MathY = MathY^2 数学平面のx座標から数学平面のy座標を算出するというただの数学。
-DxY = inst.toY (MathY) 数学平面のy座標をDxLib平面のy座標に変換
+`FromMathPlane inst(1000,500,1000)` 第1象限と第2象限が等しく見えるように調整
+`for(DxX=0 ;DxX<1000 ;DxX++)` DxLib画面内、つまりx座標0から1000まで描画したい
+`MathX = inst.fromX (DxX)` DxLib平面のx座標を数学平面のx座標に変換
+`MathY = MathY^2` 数学平面のx座標から数学平面のy座標を算出するというただの数学。
+`DxY = inst.toY (MathY) ` 数学平面のy座標をDxLib平面のy座標に変換
+> この時点での(DxX,DxY)が例題の方程式を通る点となる
 
